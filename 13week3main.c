@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include "13week3.h"
+#define SIZE 16
+int main()
+{
+	int binary[SIZE];
+	int decimal =-87;
+	initArray(binary, SIZE, 0);
+	dec_to_bin(binary, decimal, SIZE);
+	printArray(binary, SIZE);
+	return 0;
+}
